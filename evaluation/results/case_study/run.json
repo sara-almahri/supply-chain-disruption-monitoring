@@ -1,0 +1,65 @@
+{
+ "run_id": "CASE_RU_UA_MERC",
+ "monitored_company": "Mercedes-Benz Group AG",
+ "model": "gpt-4o",
+ "expected_snapshot": "gpt-4o-2024-08-06",
+ "served_models": [
+  "gpt-4o-2024-08-06",
+  "text-embedding-3-small"
+ ],
+ "started": "2026-10-18T11:53:45",
+ "finished": "2026-10-18T11:54:50",
+ "runtime_seconds": 64.9,
+ "crew_runtime_seconds": 53.0,
+ "cost": {
+  "calls": 28,
+  "by_served_model": {
+   "gpt-4o-2024-08-06": 23,
+   "text-embedding-3-small": 5
+  },
+  "prompt_tokens": 119131,
+  "cached_tokens": 47744,
+  "completion_tokens": 5471,
+  "usd": 0.29282,
+  "unpriced_models": []
+ },
+ "kg_chain_counts": {
+  "tier_1": 0,
+  "tier_2": 6,
+  "tier_3": 128,
+  "tier_4": 1738
+ },
+ "tasks": [
+  "analyze_disruptions_task",
+  "kg_query_task",
+  "product_search_task",
+  "risk_manager_task",
+  "decision_making_task",
+  "sourcing_task"
+ ],
+ "agents": [
+  "Supply Chain Disruption Radar for {company_name}",
+  "Supply Chain Pathfinder for {company_name}",
+  "Product Intelligence Engine",
+  "Quantitative Risk Modeler for {company_name}",
+  "Chief Supply Chain Officer for {company_name}",
+  "Supplier Intelligence Platform"
+ ],
+ "provenance": {
+  "python": "3.12.2",
+  "platform": "macOS-14.1-arm64-arm-64bit",
+  "crewai": "1.9.3",
+  "openai": "1.83.0",
+  "neo4j": "6.1.0"
+ },
+ "graph": {
+  "nodes": 6318,
+  "relationships": 22862,
+  "company_nodes": 6222,
+  "companies_to_embed": 0,
+  "monitored_company_present": true,
+  "vector_index": [
+   "company_embedding_index"
+  ]
+ }
+}
